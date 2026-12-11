@@ -8,3 +8,6 @@ Tests: `node --check studio.mjs`; `node --test mesh.test.mjs` (5/5 passed). IVL-
 
 ## Hotfix v0.2.2
 Both shaders explicitly declare `precision highp int;`. Original link failure reproduced and corrected link verified using Mesa OpenGL ES 3.2 (llvmpipe). Firefox device retest pending. No artistic changes.
+
+## Refinement v0.2.3 — neutral face
+Owner confirmed v0.2.2 displays in Firefox, praised fin translucency and rejected the smiling mouth. Remove only the added mouth shading cue; retain all other visual formulas and controls, including the shader precision fix. No new anatomical mouth modeled. Run on loopback port 8769 instead of 8767. Native GLES compile/link and unit regression tested; owner visual retest pending.

@@ -28,3 +28,6 @@ Owner welcomed refinement. Original preserved; comparison studio with fin root f
 
 ## B-02 hotfix
 Owner runtime FAIL v0.2.1 (shader uniform precision mismatch). v0.2.2 native GLES compile/link PASS, 17/17 unit tests PASS. Firefox retest pending; no art approval. [Report](../experiments/IVL-001/IVL-001B-02-hotfix.md).
+
+## B-02 neutral face refinement
+v0.2.2 owner runtime PASS, positive fin translucency feedback and negative smiling mouth feedback. v0.2.3 targeted correction, 17/17 unit tests and native shader link PASS; device visual retest pending. [Report](../experiments/IVL-001/IVL-001B-02-neutral-face.md).
