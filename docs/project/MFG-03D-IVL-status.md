@@ -7,7 +7,8 @@
 | MFG-03D | IN_PROGRESS — theoretical study documented |
 | IVL-001 | ARCHITECTURE_DRAFT_DOCUMENTED |
 | IVL-001A | PARTIAL_PASS — implementation and unit tests complete; Firefox device smoke PASS; detailed controls pending |
-| IVL-001B-01 | CANDIDATE_IMPLEMENTED / MESH_TEST_PASS / DEVICE_REVIEW_PENDING |
+| IVL-001B-01 | FAVORABLE_INITIAL_OWNER_FEEDBACK — shape, fluid motion, controls |
+| IVL-001B-02 | REFINEMENT_IMPLEMENTED / DEVICE_REVIEW_PENDING |
 | IVL-001C–E | NOT_STARTED |
 | MFG-04 GDD / MFG-05 final architecture | NOT_STARTED |
 
@@ -21,3 +22,6 @@ Core simulation, input, diagnostic native WebGL2 adapter, camera and rolling met
 
 ## Character Studio checkpoint
 Owner approved proceeding to B. Candidate 01 source and report committed, separate from A. 5 mesh tests and 12 core regressions passed; browser blocked by EGL/ANGLE, art acceptance open. See [report](../experiments/IVL-001/IVL-001B-01-report.md).
+
+## B-02 checkpoint
+Owner welcomed refinement. Original preserved; comparison studio with fin root flex, translucent membranes and surface details. 17/17 unchanged mesh/core tests PASS; new browser rendering not tested. See [report](../experiments/IVL-001/IVL-001B-02-report.md).

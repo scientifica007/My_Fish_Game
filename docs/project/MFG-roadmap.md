@@ -8,7 +8,7 @@
 | MFG-02 | المراجعة والتنقيح | COMPLETE |
 | MFG-03 | المرجعية الفنية: الألوان والرسومات والحركة | DRAFT / REWORK_REQUIRED |
 | MFG-03D | دراسة التميز البصري والجدوى | IN_PROGRESS |
-| IVL-001 | المختبر الجمالي التفاعلي (هندسة تجريبية قبل GDD الكامل) | IVL-001A device smoke PASS; IVL-001B-01 candidate implemented, review pending |
+| IVL-001 | المختبر الجمالي التفاعلي (هندسة تجريبية قبل GDD الكامل) | IVL-001A device smoke PASS; IVL-001B-01 favorable initial feedback; B-02 refinement review pending |
 | MFG-04 | Game Design Document (GDD) | NOT_STARTED |
 | MFG-05 | Game Architecture Document (GAD) | NOT_STARTED |
 | MFG-06 | النموذج الحركي للسمكة | NOT_STARTED |
