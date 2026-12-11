@@ -52,3 +52,6 @@ Owner favorably reviewed concept sheet. EXP-01 v0.4.0 prototype implements align
 
 ## Far-eye correction
 Owner confirmed display in Firefox but reported overlapping far eye. Six patch masks corrected in v0.4.1; 6/6 mask checks, 11/11 lab tests, 8/8 native draws. Device retest pending. Original artwork unchanged. [Report](../experiments/IVL-001/IVL-001B-EXP-01-eye-fix.md).
+
+## Eye rig proof of concept
+v0.4.2 neutral-only independent eyes implemented, default original unchanged. 28/28 unit/regression checks and 13 native draws PASS. Art/device review pending; v0.4.1 device correction not explicitly confirmed. [Report](../experiments/IVL-001/IVL-001B-EXP-EYES-01-report.md).
