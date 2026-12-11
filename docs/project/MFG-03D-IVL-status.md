@@ -7,7 +7,8 @@
 | MFG-03D | IN_PROGRESS — theoretical study documented |
 | IVL-001 | ARCHITECTURE_DRAFT_DOCUMENTED |
 | IVL-001A | PARTIAL_PASS — implementation and unit tests complete; Firefox device smoke PASS; detailed controls pending |
-| IVL-001B–E | NOT_STARTED |
+| IVL-001B-01 | CANDIDATE_IMPLEMENTED / MESH_TEST_PASS / DEVICE_REVIEW_PENDING |
+| IVL-001C–E | NOT_STARTED |
 | MFG-04 GDD / MFG-05 final architecture | NOT_STARTED |
 
 Owner authorized continuing and documentation. This checkpoint supplements the initial roadmap; IVL precedes full GDD and architecture as an isolated feasibility experiment, not a change to the approved core scenario. The next increment is IVL-001A after owner acceptance of experimental design. No code, dependencies, workflows, deployment or tests created by this documentation commit. No final asset or renderer approval. 
@@ -17,3 +18,6 @@ Core simulation, input, diagnostic native WebGL2 adapter, camera and rolling met
 
 ## Owner smoke R01
 [Evidence summary](../experiments/IVL-001/IVL-001A-owner-smoke-R01.md): 4912 intervals, aggregate 59.71 FPS, P95/P99 18 ms, zero >50 ms and zero reported errors. IVL-001B ready for owner authorization; no art or formal performance acceptance.
+
+## Character Studio checkpoint
+Owner approved proceeding to B. Candidate 01 source and report committed, separate from A. 5 mesh tests and 12 core regressions passed; browser blocked by EGL/ANGLE, art acceptance open. See [report](../experiments/IVL-001/IVL-001B-01-report.md).

@@ -34,3 +34,6 @@
 [Local run instructions](lab/ivl-001/README.md) · [Evidence and deviations](docs/experiments/IVL-001/IVL-001A-report.md). Temporary native WebGL2 placeholder; Firefox device smoke PASS; no art or formal benchmark acceptance.
 
 [Owner device smoke R01](docs/experiments/IVL-001/IVL-001A-owner-smoke-R01.md)
+
+## IVL-001B-01 — Character Studio
+[Source and run instructions](lab/ivl-001b/README.md) · [Report](docs/experiments/IVL-001/IVL-001B-01-report.md). Original procedural 3D candidate; mesh tests 5/5 PASS, core regression 12/12 PASS; browser and visual acceptance pending.
