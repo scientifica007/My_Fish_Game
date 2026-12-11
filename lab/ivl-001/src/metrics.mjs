@@ -1,0 +1,3 @@
+export function percentile(values,p){if(!values.length)return null;const a=[...values].sort((x,y)=>x-y);return a[Math.max(0,Math.ceil(p*a.length)-1)];}
+export function summarize(values){const median=percentile(values,.5);return {samples:values.length,medianFps:median>0?1000/median:null,p95Ms:percentile(values,.95),p99Ms:percentile(values,.99),maxMs:values.length?Math.max(...values):null,over50Ms:values.filter(v=>v>50).length};}
+export function recorder(limit=12000){const samples=[];return {samples,add(ms){if(Number.isFinite(ms)&&ms>0){if(samples.length===limit)samples.shift();samples.push(ms);}},clear(){samples.length=0;},summary(){return summarize(samples);}};}
