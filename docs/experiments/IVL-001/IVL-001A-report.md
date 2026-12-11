@@ -41,3 +41,6 @@ Follow lab README. Confirm RUNNING, correct up/down/left/right, diagonal, shift,
 
 ## Decision
 Keep the independent core; validate browser before claiming engineering foundation complete. Next: IVL-001B character and motion, original art candidate and owner review, after smoke test. The rejected visual studies remain excluded.
+
+## Subsequent evidence (R01)
+The historical environment blocker above remains recorded. Owner subsequently verified Firefox boot/render/export on 2026-12-11. See [R01](IVL-001A-owner-smoke-R01.md). Current status PARTIAL_PASS / DEVICE_SMOKE_PASS; detailed control checks and benchmark not fully verified.

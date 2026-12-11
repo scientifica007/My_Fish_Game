@@ -9,7 +9,7 @@
 - MFG-01: السيناريو المفاهيمي v0.2 — APPROVED (اعتماد صاحب المشروع).
 - MFG-02: تنقيح السيناريو — COMPLETE.
 - MFG-03: المرجعية الفنية مسودة؛ الدراسات السابقة REWORK_REQUIRED.
-- MFG-03D / IVL-001: دراسة الجدوى والتصميم الهندسي موثقان؛ IVL-001A نواة تشخيصية منفذة، 12/12 اختبار وحدات، اختبار المتصفح معلق.
+- MFG-03D / IVL-001: دراسة الجدوى والتصميم الهندسي موثقان؛ IVL-001A نواة تشخيصية منفذة، 12/12 اختبار وحدات، نجح اختبار التشغيل والعرض والتصدير في Firefox؛ بقية الاختبارات التفصيلية غير مؤكدة.
 - MFG-04 / MFG-05: التصميم الوظيفي والهندسة النهائية — NOT_STARTED.
 - الهندسة النهائية واللعبة الكاملة — NOT_STARTED؛ المختبر IVL-001A منفذ جزئيًا.
 - AQUORA اسم فني مؤقت؛ لم يُتحقق من توافره التجاري.
@@ -31,4 +31,6 @@
 الوثائق مرجعية تصميمية وليست ادعاءً بوجود لعبة قابلة للتشغيل. لا يتم الانتقال إلى البناء قبل تصميم الهندسة واعتمادها. التوسع تدريجي وفق نتائج التجريب.
 
 ## IVL-001A — diagnostic foundation
-[Local run instructions](lab/ivl-001/README.md) · [Evidence and deviations](docs/experiments/IVL-001/IVL-001A-report.md). Temporary native WebGL2 placeholder; no art or browser acceptance.
+[Local run instructions](lab/ivl-001/README.md) · [Evidence and deviations](docs/experiments/IVL-001/IVL-001A-report.md). Temporary native WebGL2 placeholder; Firefox device smoke PASS; no art or formal benchmark acceptance.
+
+[Owner device smoke R01](docs/experiments/IVL-001/IVL-001A-owner-smoke-R01.md)
