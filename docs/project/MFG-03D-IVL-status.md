@@ -49,3 +49,6 @@ Owner approved contextual expression design; EXP-01 documented. EXP-02 art board
 
 ## Expression prototype checkpoint
 Owner favorably reviewed concept sheet. EXP-01 v0.4.0 prototype implements aligned face patches, smooth pose weights, manual/event controls and optional body wave rate. 11/11 lab, 12/12 core regression; native draw 8/8 PASS. No independent facial rig, browser test or gameplay integration. [Report](../experiments/IVL-001/IVL-001B-EXP-01-report.md).
+
+## Far-eye correction
+Owner confirmed display in Firefox but reported overlapping far eye. Six patch masks corrected in v0.4.1; 6/6 mask checks, 11/11 lab tests, 8/8 native draws. Device retest pending. Original artwork unchanged. [Report](../experiments/IVL-001/IVL-001B-EXP-01-eye-fix.md).

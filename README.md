@@ -62,3 +62,5 @@ IVL-001B-2D-03 v0.3.2 artwork APPROVED by owner; animated browser acceptance rem
 
 ## Expression laboratory v0.4.0
 [Lab](lab/ivl-001b-expressions/README.md) · [Report](docs/experiments/IVL-001/IVL-001B-EXP-01-report.md). Six face patches, event simulation and blending; 23/23 unit/regression checks and native draw PASS; device and artistic review pending. Full binary art in local ZIP.
+
+EXP-01 v0.4.1: far-eye compositing defect corrected; [report](docs/experiments/IVL-001/IVL-001B-EXP-01-eye-fix.md). Device retest pending.
