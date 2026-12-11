@@ -53,3 +53,6 @@ B-02 v0.2.2 owner runtime PASS; fin translucency praised, smiling mouth rejected
 
 ## IVL-001B-2D-03 — Cartoon alternative
 Owner positively evaluated v0.3.1; preserved. [Cartoon candidate](lab/ivl-001b-2d-cartoon/README.md) · [Report](docs/experiments/IVL-001/IVL-001B-2D-03-report.md). Same GPU renderer, new artwork, owner review pending.
+
+## Owner artwork approval
+IVL-001B-2D-03 v0.3.2 artwork APPROVED by owner; animated browser acceptance remains pending. v0.3.1 natural alternative PRESERVED. Proposed default protagonist: C03, not yet finalized. See [decision record](docs/design/IVL-001B-character-approval.md).

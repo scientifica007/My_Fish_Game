@@ -40,3 +40,6 @@ Owner reports heavy Canvas 2D animation and ordinary art. New v0.3.1 candidate: 
 
 ## Cartoon alternative checkpoint
 v0.3.1 FAVORABLE_OWNER_FEEDBACK / PRESERVED. Owner requested a separate cartoon candidate. v0.3.2 implemented; 17/17 unit tests and native draw PASS, art and browser review pending. [Report](../experiments/IVL-001/IVL-001B-2D-03-report.md).
+
+## Owner artwork decision
+C03 cartoon artwork v0.3.2 APPROVED; C02 natural artwork v0.3.1 preserved per owner instruction. Motion/runtime on owner device not yet confirmed for C03. Next proposed step: owner runtime verification, then integration with shared XY simulation. No engine selection or final game acceptance.
