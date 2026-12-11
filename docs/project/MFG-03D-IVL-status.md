@@ -46,3 +46,6 @@ C03 cartoon artwork v0.3.2 APPROVED; C02 natural artwork v0.3.1 preserved per ow
 
 ## EXP checkpoint
 Owner approved contextual expression design; EXP-01 documented. EXP-02 art board for fear, anger, courage, initiative, determination and achievement joy is the next visual study. No runtime implementation or changes to approved C03. [Specification](../design/IVL-001B-EXP-expression-spec-v0.1.md).
+
+## Expression prototype checkpoint
+Owner favorably reviewed concept sheet. EXP-01 v0.4.0 prototype implements aligned face patches, smooth pose weights, manual/event controls and optional body wave rate. 11/11 lab, 12/12 core regression; native draw 8/8 PASS. No independent facial rig, browser test or gameplay integration. [Report](../experiments/IVL-001/IVL-001B-EXP-01-report.md).

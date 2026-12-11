@@ -59,3 +59,6 @@ IVL-001B-2D-03 v0.3.2 artwork APPROVED by owner; animated browser acceptance rem
 
 ## Expressive character study
 [Expression specification v0.1](docs/design/IVL-001B-EXP-expression-spec-v0.1.md). Owner approved exploration; concept board and runtime still require review. Approved C03 and preserved C02 unchanged.
+
+## Expression laboratory v0.4.0
+[Lab](lab/ivl-001b-expressions/README.md) · [Report](docs/experiments/IVL-001/IVL-001B-EXP-01-report.md). Six face patches, event simulation and blending; 23/23 unit/regression checks and native draw PASS; device and artistic review pending. Full binary art in local ZIP.
