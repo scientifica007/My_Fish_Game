@@ -1,0 +1,7 @@
+# AQUORA — IVL-001B-2D-01 v0.3.0
+
+Experimental original layered 2D clownfish, not a final character approval. The owner-provided natural fish photograph was used as visual inspiration only; no pixels from it are included. Canvas 2D draws four independently rasterized SVG layers (tail, median fins, body, pectoral fin) using a shared piecewise affine axial deformation. Pectoral flex adds a root-relative displacement; tail foreshortening approximates lateral movement. Turn uses continuous horizontal compression and expansion into the mirrored profile; no actual front-view pose or 3D orbit. No external assets, dependencies or music. Previous 3D candidates remain intact.
+
+Run `python3 -m http.server 8770 --bind 127.0.0.1` in this directory, then open `http://127.0.0.1:8770/`. Do not use file://. Adjust rate, wave, fin flexibility, zoom, light and background; test Rest pose, Pause, Turn and Reset. Light is a brightness approximation, not normal-map lighting. FPS is diagnostic only.
+
+`node --test motion.test.mjs` passed 6/6; `node --check studio.mjs` passed; prior core regression 12/12 passed. SVG static render verified via CairoSVG. Chromium localhost access blocked by administrator before page load; browser animation, controls, performance and visual approval remain pending. Strip overlaps can introduce seams or alpha artifacts. Not integrated with gameplay yet. No claim that 2D is superior until comparison on the owner device.

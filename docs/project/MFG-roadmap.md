@@ -39,3 +39,6 @@
 
 ## إدارة المرجعية
 تُفصل القرارات المعتمدة عن الفرضيات. تُوثق التغييرات في إصدار لاحق مع السبب والأثر والاعتماد. لا تعد نتائج غير مجربة إنجازًا. لا تبدأ المرحلة التالية أو الكتابة البرمجية قبل الإذن المناسب من صاحب المشروع.
+
+## Parallel character study
+IVL-001B-2D-01: Canvas 2D character candidate alongside 3D; device review and comparison pending before integration. Concept v0.2 unchanged.

@@ -31,3 +31,6 @@ Owner runtime FAIL v0.2.1 (shader uniform precision mismatch). v0.2.2 native GLE
 
 ## B-02 neutral face refinement
 v0.2.2 owner runtime PASS, positive fin translucency feedback and negative smiling mouth feedback. v0.2.3 targeted correction, 17/17 unit tests and native shader link PASS; device visual retest pending. [Report](../experiments/IVL-001/IVL-001B-02-neutral-face.md).
+
+## Parallel 2D experiment
+Owner approved testing a natural-inspired 2D character. IVL-001B-2D-01 v0.3.0 implemented; motion 6/6 and prior core 12/12 PASS, static art rendered, device animation and comparison pending. No final choice, 3D remains available. [Report](../experiments/IVL-001/IVL-001B-2D-01-report.md).

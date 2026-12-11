@@ -44,3 +44,6 @@
 B-02 v0.2.1 Firefox link failure reproduced; v0.2.2 native GLES link PASS, device retest pending. [Hotfix report](docs/experiments/IVL-001/IVL-001B-02-hotfix.md).
 
 B-02 v0.2.2 owner runtime PASS; fin translucency praised, smiling mouth rejected. v0.2.3 removes only the added mouth shading cue; native compile/link PASS, visual review pending. [Refinement report](docs/experiments/IVL-001/IVL-001B-02-neutral-face.md).
+
+## IVL-001B-2D-01 — parallel 2D character experiment
+[Source and instructions](lab/ivl-001b-2d/README.md) · [Experiment report](docs/experiments/IVL-001/IVL-001B-2D-01-report.md). 3D retained; 2D candidate implemented, motion tests 6/6 PASS, browser and art review pending.
