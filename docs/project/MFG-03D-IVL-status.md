@@ -34,3 +34,6 @@ v0.2.2 owner runtime PASS, positive fin translucency feedback and negative smili
 
 ## Parallel 2D experiment
 Owner approved testing a natural-inspired 2D character. IVL-001B-2D-01 v0.3.0 implemented; motion 6/6 and prior core 12/12 PASS, static art rendered, device animation and comparison pending. No final choice, 3D remains available. [Report](../experiments/IVL-001/IVL-001B-2D-01-report.md).
+
+## GPU 2D candidate checkpoint
+Owner reports heavy Canvas 2D animation and ordinary art. New v0.3.1 candidate: planar GPU mesh, original generated artwork, 1 draw, 17/17 unit tests, native draw PASS; device performance and art review pending. [Report](../experiments/IVL-001/IVL-001B-2D-02-report.md).
