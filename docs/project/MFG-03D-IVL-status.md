@@ -37,3 +37,6 @@ Owner approved testing a natural-inspired 2D character. IVL-001B-2D-01 v0.3.0 im
 
 ## GPU 2D candidate checkpoint
 Owner reports heavy Canvas 2D animation and ordinary art. New v0.3.1 candidate: planar GPU mesh, original generated artwork, 1 draw, 17/17 unit tests, native draw PASS; device performance and art review pending. [Report](../experiments/IVL-001/IVL-001B-2D-02-report.md).
+
+## Cartoon alternative checkpoint
+v0.3.1 FAVORABLE_OWNER_FEEDBACK / PRESERVED. Owner requested a separate cartoon candidate. v0.3.2 implemented; 17/17 unit tests and native draw PASS, art and browser review pending. [Report](../experiments/IVL-001/IVL-001B-2D-03-report.md).
