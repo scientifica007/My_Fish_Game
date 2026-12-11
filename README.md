@@ -40,3 +40,5 @@
 
 ## IVL-001B-02 — refinement
 [Comparison studio](lab/ivl-001b-r02/README.md) · [Report](docs/experiments/IVL-001/IVL-001B-02-report.md). Favorable initial owner feedback on B-01; B-02 comparison pending. Original preserved.
+
+B-02 v0.2.1 Firefox link failure reproduced; v0.2.2 native GLES link PASS, device retest pending. [Hotfix report](docs/experiments/IVL-001/IVL-001B-02-hotfix.md).

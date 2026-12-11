@@ -25,3 +25,6 @@ Owner approved proceeding to B. Candidate 01 source and report committed, separa
 
 ## B-02 checkpoint
 Owner welcomed refinement. Original preserved; comparison studio with fin root flex, translucent membranes and surface details. 17/17 unchanged mesh/core tests PASS; new browser rendering not tested. See [report](../experiments/IVL-001/IVL-001B-02-report.md).
+
+## B-02 hotfix
+Owner runtime FAIL v0.2.1 (shader uniform precision mismatch). v0.2.2 native GLES compile/link PASS, 17/17 unit tests PASS. Firefox retest pending; no art approval. [Report](../experiments/IVL-001/IVL-001B-02-hotfix.md).
