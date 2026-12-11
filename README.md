@@ -8,7 +8,9 @@
 
 - MFG-01: السيناريو المفاهيمي v0.2 — APPROVED (اعتماد صاحب المشروع).
 - MFG-02: تنقيح السيناريو — COMPLETE.
-- MFG-03 / MFG-04: المرجعية الفنية والتصميم الوظيفي — NOT_STARTED.
+- MFG-03: المرجعية الفنية مسودة؛ الدراسات السابقة REWORK_REQUIRED.
+- MFG-03D / IVL-001: دراسة الجدوى والتصميم الهندسي التجريبي موثقان؛ التنفيذ والاختبار لم يبدآ.
+- MFG-04 / MFG-05: التصميم الوظيفي والهندسة النهائية — NOT_STARTED.
 - الهندسة والبرمجة والتجريب — NOT_STARTED.
 - AQUORA اسم فني مؤقت؛ لم يُتحقق من توافره التجاري.
 
@@ -20,5 +22,10 @@
 | [Concept Review](docs/design/MFG-02-concept-review.md) | النقد والتنقيح وسجل القرارات |
 | [Quality and Vertical Slice](docs/quality/MFG-quality-baseline.md) | أهداف الجودة وفرضيات النموذج الأول |
 | [Roadmap](docs/project/MFG-roadmap.md) | مراحل المشروع وبوابات الاعتماد |
+| [Art Direction](docs/design/MFG-03-art-direction-v0.1.md) | المرجعية الفنية ومسائل إعادة التصميم |
+| [Visual Feasibility](docs/research/MFG-03D-visual-feasibility-v0.1.md) | دراسة الجدوى النظرية |
+| [IVL Architecture](docs/architecture/IVL-001-architecture-v0.1.md) | هندسة المختبر التجريبي |
+| [IVL Protocol](docs/quality/IVL-001-test-protocol-v0.1.md) | بروتوكول القياس والقبول |
+| [Current checkpoint](docs/project/MFG-03D-IVL-status.md) | الحالة الحالية والخطوة التالية |
 
 الوثائق مرجعية تصميمية وليست ادعاءً بوجود لعبة قابلة للتشغيل. لا يتم الانتقال إلى البناء قبل تصميم الهندسة واعتمادها. التوسع تدريجي وفق نتائج التجريب.
