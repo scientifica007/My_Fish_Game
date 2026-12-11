@@ -56,3 +56,6 @@ Owner positively evaluated v0.3.1; preserved. [Cartoon candidate](lab/ivl-001b-2
 
 ## Owner artwork approval
 IVL-001B-2D-03 v0.3.2 artwork APPROVED by owner; animated browser acceptance remains pending. v0.3.1 natural alternative PRESERVED. Proposed default protagonist: C03, not yet finalized. See [decision record](docs/design/IVL-001B-character-approval.md).
+
+## Expressive character study
+[Expression specification v0.1](docs/design/IVL-001B-EXP-expression-spec-v0.1.md). Owner approved exploration; concept board and runtime still require review. Approved C03 and preserved C02 unchanged.

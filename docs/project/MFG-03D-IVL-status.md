@@ -43,3 +43,6 @@ v0.3.1 FAVORABLE_OWNER_FEEDBACK / PRESERVED. Owner requested a separate cartoon 
 
 ## Owner artwork decision
 C03 cartoon artwork v0.3.2 APPROVED; C02 natural artwork v0.3.1 preserved per owner instruction. Motion/runtime on owner device not yet confirmed for C03. Next proposed step: owner runtime verification, then integration with shared XY simulation. No engine selection or final game acceptance.
+
+## EXP checkpoint
+Owner approved contextual expression design; EXP-01 documented. EXP-02 art board for fear, anger, courage, initiative, determination and achievement joy is the next visual study. No runtime implementation or changes to approved C03. [Specification](../design/IVL-001B-EXP-expression-spec-v0.1.md).
