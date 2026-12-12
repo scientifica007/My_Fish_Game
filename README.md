@@ -82,3 +82,6 @@ EXP-01 v0.4.1: far-eye compositing defect corrected; [report](docs/experiments/I
 
 ## Clearer forward gaze v0.5.2
 [Report](docs/experiments/IVL-001/IVL-001B-INT-03-report.md) · [Lab](lab/ivl-001b-integration-r03/README.md). v0.5.1 gaze not fully accepted; normal eye interiors reconstructed, previous assets preserved. Device review pending.
+
+### Owner acceptance of v0.5.2
+Forward gaze accepted for the current stage. Firefox device diagnostic: 2/2 treasures, mean 59.41 FPS, P95 18 ms; one 91 ms frame. Preserve v0.5.2 as integration reference; next proposed stage IVL-001C environment design, not started.

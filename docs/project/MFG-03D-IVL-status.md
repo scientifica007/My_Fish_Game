@@ -70,3 +70,6 @@ Owner praised integration; diagnostic data show ~60 FPS mean and two collectible
 
 ## Forward gaze refinement
 v0.5.1 device diagnostic near 60 FPS, 2/2 treasures; owner reports residual viewer-directed gaze. v0.5.2 targeted eye art rework, 36 unit and 16 native draw cases PASS, visual/device retest pending. [Report](../experiments/IVL-001/IVL-001B-INT-03-report.md).
+
+## Integration reference acceptance
+2026-12-12: owner reports improved gaze and accepts v0.5.2. Device runtime observed in Firefox; 2/2 treasures, 2044 frame intervals, mean 59.41 FPS, P95 18 ms, P99 22 ms, one 91 ms frame, 0.0167 s dropped simulation. Diagnostic only, not controlled benchmark. Forward-gaze refinement closed for this stage; remaining facial rig and environment work open. Next proposed IVL-001C visual direction; no implementation authorization inferred.
