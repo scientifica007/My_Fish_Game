@@ -64,3 +64,6 @@ v0.4.3 frozen-eye approach rejected by owner. v0.4.4 reconstructs coherent compl
 
 ## Integration checkpoint
 v0.4.4 far-eye correction provisionally accepted by owner. IVL-001B-INT-01 v0.5.0 implemented locally, 36 unit tests and 16 native draw cases PASS. Browser acceptance pending; scene diagnostic only. [Report](../experiments/IVL-001/IVL-001B-INT-01-report.md).
+
+## Attentive swimming checkpoint
+Owner praised integration; diagnostic data show ~60 FPS mean and two collectibles collected. v0.5.1 normal forward gaze and achievement eye contact candidate, 36/36 tests and native draw checks passed, device/art review pending. [Report](../experiments/IVL-001/IVL-001B-INT-02-report.md).

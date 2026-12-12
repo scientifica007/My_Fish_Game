@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {makeGrid,deform,turnScale} from './mesh.mjs';
+test('grid counts and bounds',()=>{const g=makeGrid();assert.equal(g.vertices.length,3250);assert.equal(g.triangles,3072);assert.equal(g.indices.length,9216);assert.ok(g.indices.every(i=>i<1625));assert.ok(g.vertices.every(x=>x>=0&&x<=1));});
+test('grid deterministic and invalid inputs rejected',()=>{assert.deepEqual(makeGrid(),makeGrid());assert.throws(()=>makeGrid(0,1));assert.throws(()=>makeGrid(1000,1000));});
+test('rest pose and stable head',()=>{for(let u=0;u<=1;u+=.05){assert.deepEqual(deform(u,.2,1,0,0),[u-.5,.15]);}for(let t=0;t<7;t+=.1)assert.deepEqual(deform(.9,.2,t,1,1),[.4,.15]);});
+test('finite and orientation preserved across sampled poses',()=>{for(let t=0;t<7;t+=.2)for(let y=0;y<24;y++)for(let x=0;x<64;x++){const p=deform(x/64,y/24,t,1,1),q=deform((x+1)/64,y/24,t,1,1),r=deform(x/64,(y+1)/24,t,1,1);assert.ok([...p,...q,...r].every(Number.isFinite));const det=(q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0]);assert.ok(det<0);}});
+test('turn endpoints and symmetry',()=>{assert.equal(turnScale(0),1);assert.equal(turnScale(1),-1);assert.ok(Math.abs(turnScale(.5))<1e-12);});

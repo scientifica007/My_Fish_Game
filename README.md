@@ -76,3 +76,6 @@ EXP-01 v0.4.1: far-eye compositing defect corrected; [report](docs/experiments/I
 
 ## Character integration v0.5.0
 [Integration report](docs/experiments/IVL-001/IVL-001B-INT-01-report.md). Owner provisionally accepted v0.4.4 far-eye correction and authorized integration. Local complete prototype, 36 unit tests and 16 native draws PASS; browser review pending.
+
+## Attentive swimming v0.5.1
+[Report](docs/experiments/IVL-001/IVL-001B-INT-02-report.md). v0.5.0 owner runtime observed; forward-looking ordinary smile and original player-facing celebration added. Device retest pending.

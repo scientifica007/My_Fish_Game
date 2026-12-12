@@ -1,0 +1,15 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {CFG,inputVector,current,initialState,step,clock,advance,interpolate,cameraStep} from './core.mjs';import {percentile,summarize,recorder} from './metrics.mjs';
+const near=(a,b,e=1e-8)=>assert.ok(Math.abs(a-b)<e,`${a} != ${b}`), u=(x,y,fast=false)=>({x,y,fast});
+test('arrow signs and WASD',()=>{const v=inputVector(new Set(['ArrowUp','KeyD']));near(v.x,Math.SQRT1_2);near(v.y,Math.SQRT1_2);assert.equal(v.fast,false);assert.equal(inputVector(new Set(['KeyS'])).y,-1);assert.equal(inputVector(new Set(['ArrowLeft'])).x,-1);});
+test('opposed keys cancel',()=>assert.deepEqual(inputVector(new Set(['ArrowLeft','KeyD','ArrowUp','KeyS'])),u(0,0)));
+test('current bounded',()=>{for(let i=0;i<1000;i++){const c=current(i*.1,i*.2,i*.3);assert.ok(Math.hypot(c.x,c.y)<=CFG.maxCurrent);}});
+test('normal diagonal speed and Z invariant',()=>{let s=initialState();for(let i=0;i<200;i++)s=step(s,u(1,1));near(Math.hypot(s.vx,s.vy),4);assert.equal(s.z,0);});
+test('fast and deceleration',()=>{let s=initialState();for(let i=0;i<60;i++)s=step(s,u(1,0,true));near(s.vx,7);for(let i=0;i<60;i++)s=step(s,u(0,0));near(s.vx,0);});
+test('boundary clamp',()=>{let s=initialState();for(let i=0;i<1000;i++)s=step(s,u(1,0,true));assert.equal(s.x,30);assert.equal(s.vx,0);});
+test('deterministic route',()=>{const run=()=>{let s=initialState();for(let i=0;i<1000;i++)s=step(s,u(Math.sin(i),Math.cos(i),i%3===0));return s;};assert.deepEqual(run(),run());});
+test('bounded continuous turn',()=>{const a=initialState(),b=step(a,u(-1,0));near(Math.abs(b.angle),Math.PI/15);assert.ok(b.vx<0);});
+test('fixed-step chunk invariance',()=>{let a=initialState(),b=initialState();const ca=clock(),cb=clock();for(let i=0;i<60;i++)advance(ca,1/60,()=>a=step(a,u(1,0)));for(let i=0;i<30;i++)advance(cb,1/30,()=>b=step(b,u(1,0)));assert.deepEqual(a,b);});
+test('catchup bounded and discarded time accounted',()=>{const c=clock();let n=0;advance(c,1,()=>n++);assert.equal(n,5);near(n*CFG.dt+c.acc+c.dropped,1);});
+test('interpolation and camera',()=>{const a=initialState(),b={...a,x:10,y:4};assert.equal(interpolate(a,b,.5).x,5);const c=cameraStep({x:0,y:0},b,.1,15,8);assert.ok(c.x>0&&c.x<10);});
+test('percentiles and rolling recorder',()=>{assert.equal(percentile([1,2,3,4],.95),4);assert.equal(summarize([]).medianFps,null);const r=recorder(3);[10,20,30,60].forEach(v=>r.add(v));assert.deepEqual(r.samples,[20,30,60]);assert.equal(r.summary().over50Ms,1);});
