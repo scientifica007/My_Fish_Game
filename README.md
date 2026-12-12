@@ -70,3 +70,6 @@ EXP-01 v0.4.1: far-eye compositing defect corrected; [report](docs/experiments/I
 
 ## Stable far-eye repair v0.4.3
 [Lab](lab/ivl-001b-eyes-r02/README.md) · [Report](docs/experiments/IVL-001/IVL-001B-EXP-EYES-02-report.md). Original far eye preserved in six expression patches, device retest pending.
+
+## Coherent face repair v0.4.4
+[Lab](lab/ivl-001b-eyes-r03/README.md) · [Report](docs/experiments/IVL-001/IVL-001B-EXP-EYES-03-report.md). Frozen far eye rejected; both eyes express each pose again. Device retest pending.

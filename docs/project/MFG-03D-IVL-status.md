@@ -58,3 +58,6 @@ v0.4.2 neutral-only independent eyes implemented, default original unchanged. 28
 
 ## Stable eye checkpoint
 v0.4.2 device render observed; far eye distortion reported in fear/anger with independent rig off. v0.4.3 preserves original far eye, provisional asymmetry tradeoff; 6 mask + 3 blend checks, 28 unit/regression checks and 13 native draws PASS. Owner retest pending. [Report](../experiments/IVL-001/IVL-001B-EXP-EYES-02-report.md).
+
+## Coherent face checkpoint
+v0.4.3 frozen-eye approach rejected by owner. v0.4.4 reconstructs coherent complete face tiles from source art, allows small head silhouette changes, retains neutral rig as optional. 6 source-fidelity, 28 unit/regression and 13 native draws PASS. Owner visual retest pending. [Report](../experiments/IVL-001/IVL-001B-EXP-EYES-03-report.md).
