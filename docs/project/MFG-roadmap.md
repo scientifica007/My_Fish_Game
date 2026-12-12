@@ -48,3 +48,6 @@ IVL-001B-INT-03 v0.5.2: accepted for current stage. IVL-001C-01: concept keyfram
 
 ## تحديث هندسة البيئة البحرية
 IVL-001C-02: owner accepted visual direction. C-03 architecture draft documented; C-04 water/light lab pending architecture approval. [Architecture](../design/IVL-001C-03-environment-architecture-v0.1.md). No runtime change.
+
+## تحديث مختبر المياه
+IVL-001C-03 accepted for experimentation; C-04 v0.6.0 isolated lab implemented and native draw verified. Owner review pending before C-05. No playable environment integration.

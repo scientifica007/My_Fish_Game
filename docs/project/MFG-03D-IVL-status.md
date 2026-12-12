@@ -79,3 +79,6 @@ IVL-001C-01 concept keyframe created; owner review pending. No environment code,
 
 ## Environment architecture checkpoint
 Owner accepted KF01 aesthetic direction for this stage. IVL-001C-02 accepted; IVL-001C-03 draft architecture specifies layers, rendering, budgets and verification. C-04 not started. v0.5.2 unchanged. [Architecture](../design/IVL-001C-03-environment-architecture-v0.1.md).
+
+## Water laboratory checkpoint
+Owner approved environment architecture. C-04 v0.6.0 procedural water/light lab implemented; 5 unit + 36 baseline regression checks and 12 native draws passed. Browser navigation blocked before load; device/art/performance review pending. v0.5.2 unchanged. [Report](../experiments/IVL-001/IVL-001C-04-report.md).

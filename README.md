@@ -91,3 +91,6 @@ Forward gaze accepted for the current stage. Firefox device diagnostic: 2/2 trea
 
 ## Turquoise Sanctuary architecture
 Owner accepted KF01 art direction. [Environment architecture v0.1](docs/design/IVL-001C-03-environment-architecture-v0.1.md). IVL-001C-02 accepted; C-03 design draft awaiting review; no environment runtime changes.
+
+## Water and lighting v0.6.0
+[Lab](lab/ivl-001c-water/README.md) · [Report](docs/experiments/IVL-001/IVL-001C-04-report.md). Architecture accepted; isolated procedural shader study implemented, 5 new tests and 36 regression tests PASS, 12 native draws PASS. Browser review pending.

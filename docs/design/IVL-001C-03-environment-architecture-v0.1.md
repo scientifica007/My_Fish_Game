@@ -16,3 +16,6 @@ Before C-07 comparison freeze 3 x 60 s deterministic route after 10 s warmup per
 Proposed artistic weights: beauty 25, motion 20, color/light 15, depth/life 10, character fit 10, play readability 10, performance 10. Freeze anchors and thresholds with owner before scoring; no acceptance from numeric results alone.
 ## Increment sequence
 C-02 accepted art direction; C-03 architecture draft (this document); C-04 isolated water/light lab; C-05 modular asset library; C-06 environmental animation; C-07 integration; C-08 visual/performance evaluation; C-09 first playable level. C-04 implementation requires owner approval of this architecture; no source changes, new tests, runtime claims or deployment in this checkpoint.
+
+## Owner approval — 2026-12-12
+Owner: "أوافق" in response to architecture and proposed water/light laboratory. Architecture accepted for experimental implementation, proposed budgets remain targets. C-04 implemented separately; [report](../experiments/IVL-001/IVL-001C-04-report.md). No final performance or engine acceptance.
