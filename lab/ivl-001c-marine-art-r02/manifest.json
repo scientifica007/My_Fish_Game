@@ -1,0 +1,152 @@
+{
+  "version": "0.6.2",
+  "atlas": "atlas.png",
+  "atlasSize": [
+    1560,
+    1040
+  ],
+  "cellSize": 520,
+  "alpha": "straight",
+  "mipmaps": false,
+  "textureFilter": "linear",
+  "assets": [
+    {
+      "id": "reef-terrace",
+      "title": "Reef terrace",
+      "kind": "rock",
+      "file": "assets/reef-terrace.png",
+      "rect": [
+        19,
+        89,
+        482,
+        341
+      ],
+      "size": [
+        482,
+        341
+      ],
+      "anchor": [
+        0.5,
+        1
+      ],
+      "suggestedWorldWidth": 7,
+      "collision": "undefined",
+      "sha256": "39d6ef72f96030a71ddf63e89a10452cc9a82d4a1bb27879a64103836e307728"
+    },
+    {
+      "id": "reef-gateway",
+      "title": "Reef gateway",
+      "kind": "rock",
+      "file": "assets/reef-gateway.png",
+      "rect": [
+        531,
+        48,
+        497,
+        423
+      ],
+      "size": [
+        497,
+        423
+      ],
+      "anchor": [
+        0.5,
+        1
+      ],
+      "suggestedWorldWidth": 8,
+      "collision": "undefined",
+      "sha256": "01752fcc0fb255ef87f4903c80ff0e1380a65a6f74caa6cff6c8f8ee447f1516"
+    },
+    {
+      "id": "sea-pillars",
+      "title": "Eroded pillars",
+      "kind": "rock",
+      "file": "assets/sea-pillars.png",
+      "rect": [
+        1061,
+        31,
+        477,
+        458
+      ],
+      "size": [
+        477,
+        458
+      ],
+      "anchor": [
+        0.5,
+        1
+      ],
+      "suggestedWorldWidth": 6,
+      "collision": "undefined",
+      "sha256": "445a9a1745cd3da9749d552088716715f71cc25473036cfffee77d15d06c82c0"
+    },
+    {
+      "id": "sea-fan",
+      "title": "Sea fan",
+      "kind": "coral",
+      "file": "assets/sea-fan.png",
+      "rect": [
+        17,
+        562,
+        485,
+        436
+      ],
+      "size": [
+        485,
+        436
+      ],
+      "anchor": [
+        0.5,
+        1
+      ],
+      "suggestedWorldWidth": 3.8,
+      "collision": "undefined",
+      "sha256": "95c348532633704d7b77379e81f32218a63e1d575c5e5fc9174805bf6434cdd7"
+    },
+    {
+      "id": "plate-coral",
+      "title": "Plate coral",
+      "kind": "coral",
+      "file": "assets/plate-coral.png",
+      "rect": [
+        538,
+        581,
+        484,
+        397
+      ],
+      "size": [
+        484,
+        397
+      ],
+      "anchor": [
+        0.5,
+        1
+      ],
+      "suggestedWorldWidth": 4,
+      "collision": "undefined",
+      "sha256": "90d1396a386569a4bab0450134135079444f61ff5c16857d84a43b658235b12a"
+    },
+    {
+      "id": "tube-sponges",
+      "title": "Tube sponges",
+      "kind": "sponge",
+      "file": "assets/tube-sponges.png",
+      "rect": [
+        1069,
+        573,
+        462,
+        414
+      ],
+      "size": [
+        462,
+        414
+      ],
+      "anchor": [
+        0.5,
+        1
+      ],
+      "suggestedWorldWidth": 3.4,
+      "collision": "undefined",
+      "sha256": "37aa8ad3657c57172052d8065ee8d5abc88f9650874ffd8b55c911cc61d6172b"
+    }
+  ]
+}

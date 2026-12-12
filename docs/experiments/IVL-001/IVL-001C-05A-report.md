@@ -6,3 +6,6 @@ Actual static composite uses v0.6.0 water still and v0.5.2 normal fish pose (sca
 Archive AQUORA-IVL-001C-05A-v0.6.1.zip, 10177274 bytes, SHA-256 59a51c5449d8c7eee71f3fcb5cc85381ed4ef58b821c42fc8842b5ba6763510b. Local folder aquora-marine-art, optional port 8782. 
 Source sheet SHA-256 b6eeb0618260e8bfc195fce6d5a168fb0438d4b7215ed4a2c69fb24d244fee92; alternate dcab55db1e326385c406f2ec6a223556b353bc8a22f3846db3cc84f35bb20f6e; atlas 77f1cdb44946dbde17682445fc42acb76023ce59bd5ec2ca152fc7bd176afff8; scene preview ec19b5e755855b9cbed01e2d3853d5ecf705ee428cee89a217ca6fd239140583.
 Repository stores manifest (numeric serialization may differ from local), build/verification scripts, provenance and report. Complete images, gallery, preview and test log in local ZIP only; not mirrored to GitHub. To reproduce from repository scripts supply source-sheet.png and create assets directory. Next: owner reviews first batch, then extend library and animate selected vegetation, with asset review before integration. No deployment.
+
+## Subsequent owner feedback
+Owner: "ممتاز، واصل". Favorable feedback and continuation authorized; no additional device or benchmark evidence. Batch I preserved. See C-05B report.

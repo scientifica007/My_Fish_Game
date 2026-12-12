@@ -85,3 +85,6 @@ Owner approved environment architecture. C-04 v0.6.0 procedural water/light lab 
 
 ## Marine asset checkpoint
 C-04 qualitative owner acceptance and device trial reported; no measured diagnostic supplied. C-05A six separate art assets and atlas prepared; static review pending, no runtime environment integration. [Report](../experiments/IVL-001/IVL-001C-05A-report.md).
+
+## Marine assets batch II
+C-05A favorable owner feedback; C-05B v0.6.2 six assets prepared and static composition inspected. Six asset checks and opening check PASS; no browser or integration test. [Report](../experiments/IVL-001/IVL-001C-05B-report.md).

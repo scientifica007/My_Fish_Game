@@ -54,3 +54,6 @@ IVL-001C-03 accepted for experimentation; C-04 v0.6.0 isolated lab implemented a
 
 ## تحديث الأصول الفنية البحرية
 C-04 owner accepted qualitative result. C-05A first six assets prepared, review pending. C-05 remains in progress; C-06 animation and C-07 integration not started. [Report](../experiments/IVL-001/IVL-001C-05A-report.md).
+
+## Marine asset diversification
+C-05A favorable owner feedback; C-05B six further assets prepared, review pending. C-05C collectibles and artifacts proposed next. Animation and integration remain open.

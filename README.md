@@ -97,3 +97,6 @@ Owner accepted KF01 art direction. [Environment architecture v0.1](docs/design/I
 
 ## Marine art assets v0.6.1
 [Batch 1 report](docs/experiments/IVL-001/IVL-001C-05A-report.md) · [Asset metadata](lab/ivl-001c-marine-art/manifest.json). Owner liked water lab; six transparent assets and a 6 MiB decoded atlas prepared, visual review pending.
+
+## Marine assets batch II v0.6.2
+[Report](docs/experiments/IVL-001/IVL-001C-05B-report.md) · [Manifest](lab/ivl-001c-marine-art-r02/manifest.json). Favorable feedback on batch I; six additional assets, 12 total, new atlas verified. Review pending.
