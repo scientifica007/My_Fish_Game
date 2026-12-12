@@ -97,3 +97,6 @@ C-05C1 favorable feedback; C-05C2 six sprites and atlas prepared, static preview
 
 ## Marine fauna checkpoint
 C-05C2 favorable owner feedback; C-05D six sprites and atlas verified, static preview inspected. 30 cumulative art assets, no new runtime integration. Proposed initial library freeze and C-06 motion labs. [Report](../experiments/IVL-001/IVL-001C-05D-report.md).
+
+## Organic motion checkpoint
+C-05D favorable owner feedback; initial 30-asset library frozen for experiments. C-06A v0.7.0 implemented locally, 13 unit + 36 regression checks and 5 native frames PASS. Browser navigation blocked; no device benchmark or gameplay integration. [Report](../experiments/IVL-001/IVL-001C-06A-report.md).

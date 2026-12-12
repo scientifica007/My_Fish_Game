@@ -66,3 +66,6 @@ C-05C2 v0.6.4 assets prepared; review pending. C-05D marine fauna next; then ani
 
 ## Initial marine fauna batch
 C-05D v0.6.5 art prepared; owner review pending. Initial library has 30 sprites; proposed freeze before C-06A vegetation/collectible motion and C-06B creature motion. Predators deferred to hazard design. [Report](../experiments/IVL-001/IVL-001C-05D-report.md).
+
+## Environmental animation
+C-06A vegetation/treasure motion lab implemented, device review pending. C-06B fauna motion next; C-07 integration remains open. [Report](../experiments/IVL-001/IVL-001C-06A-report.md).

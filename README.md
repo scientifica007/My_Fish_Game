@@ -109,3 +109,6 @@ Owner accepted KF01 art direction. [Environment architecture v0.1](docs/design/I
 
 ## Marine fauna v0.6.5
 [Report](docs/experiments/IVL-001/IVL-001C-05D-report.md) · [Manifest](lab/ivl-001c-fauna/manifest.json). Six additional fauna sprites; 30 cumulative. Initial library review pending; motion labs next.
+
+## Organic motion v0.7.0
+[Report](docs/experiments/IVL-001/IVL-001C-06A-report.md). 27 instances, 9 draws, 13 lab + 36 baseline tests and 5 native frames PASS. Full runnable lab in local ZIP; browser review pending.
