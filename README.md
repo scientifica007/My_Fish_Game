@@ -73,3 +73,6 @@ EXP-01 v0.4.1: far-eye compositing defect corrected; [report](docs/experiments/I
 
 ## Coherent face repair v0.4.4
 [Lab](lab/ivl-001b-eyes-r03/README.md) · [Report](docs/experiments/IVL-001/IVL-001B-EXP-EYES-03-report.md). Frozen far eye rejected; both eyes express each pose again. Device retest pending.
+
+## Character integration v0.5.0
+[Integration report](docs/experiments/IVL-001/IVL-001B-INT-01-report.md). Owner provisionally accepted v0.4.4 far-eye correction and authorized integration. Local complete prototype, 36 unit tests and 16 native draws PASS; browser review pending.

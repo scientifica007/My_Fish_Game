@@ -61,3 +61,6 @@ v0.4.2 device render observed; far eye distortion reported in fear/anger with in
 
 ## Coherent face checkpoint
 v0.4.3 frozen-eye approach rejected by owner. v0.4.4 reconstructs coherent complete face tiles from source art, allows small head silhouette changes, retains neutral rig as optional. 6 source-fidelity, 28 unit/regression and 13 native draws PASS. Owner visual retest pending. [Report](../experiments/IVL-001/IVL-001B-EXP-EYES-03-report.md).
+
+## Integration checkpoint
+v0.4.4 far-eye correction provisionally accepted by owner. IVL-001B-INT-01 v0.5.0 implemented locally, 36 unit tests and 16 native draw cases PASS. Browser acceptance pending; scene diagnostic only. [Report](../experiments/IVL-001/IVL-001B-INT-01-report.md).
