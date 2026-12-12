@@ -67,3 +67,6 @@ EXP-01 v0.4.1: far-eye compositing defect corrected; [report](docs/experiments/I
 
 ## Independent eye experiment v0.4.2
 [Lab](lab/ivl-001b-eyes/README.md) · [Report](docs/experiments/IVL-001/IVL-001B-EXP-EYES-01-report.md). Neutral-only opt-in gaze/blink rig, art and device review pending. Prior versions preserved.
+
+## Stable far-eye repair v0.4.3
+[Lab](lab/ivl-001b-eyes-r02/README.md) · [Report](docs/experiments/IVL-001/IVL-001B-EXP-EYES-02-report.md). Original far eye preserved in six expression patches, device retest pending.

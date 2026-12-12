@@ -1,0 +1,10 @@
+# IVL-001B-EXP-EYES-02 — Stable far-eye repair v0.4.3
+2026-12-12 | TARGETED_FIX_TESTED / DEVICE_RETEST_PENDING
+
+Owner screenshots show v0.4.2 running in Firefox with 60 FPS diagnostic, independent eye rig disabled, fear and anger selected at full intensity. Owner reports abnormal waviness at character's left (far) eye. Static inspection of six composited patches confirms distorted contours after the v0.4.1 rowwise alignment. No evidence that the optional eye rig caused this defect. Previous corrective mask covered the original eye but did not guarantee anatomical shape.
+
+Decision: preserve the original far eye and its brow across expression patches rather than attempting a further rowwise warp. Only patch alpha modified with smooth spatial attenuation; original texture, patch RGB, neutral eye layers, renderer and JS logic unchanged. Near eye and mouth retain expression-specific painting. This reduces expression symmetry and is explicitly provisional. Independent facial rig for all expressions remains open. No guarantee against near-eye transition ghosting or neutral eye rig defects.
+
+Executed: 6/6 protected-region checks, 14,638 opaque original pixels per patch; 3 mixed/partial weight CPU cases preserve exact original RGB; 16/16 lab units and 12/12 core regression; JS syntax; Mesa EGL 1.5/GLES 3.2 llvmpipe shader compile/link and 13 draws PASS; zero GL errors; original alpha and left half preserved. Static montage inspected. No Firefox v0.4.3 retest, animation acceptance or performance benchmark. Old opaque-replacement mask criterion superseded for this preservation design; no retroactive change to prior test record.
+
+Complete ZIP: AQUORA-IVL-001B-EXP-EYES-02-v0.4.3.zip, SHA-256 77dff5a9e8658ae998290613d73a48e7e4d6d790258035b8a71ba2c31ed903e0. ZIP CRC PASS; 11/11 asset hashes PASS. Folder aquora-eyes-r02, port 8776. Binaries in ZIP only; generation and protection scripts plus source and manifest recorded in separate repository directory. Prior v0.4.2 unchanged. Owner to compare fear, anger, determination and intermediate blends. No deployment or gameplay integration.

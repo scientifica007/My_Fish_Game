@@ -55,3 +55,6 @@ Owner confirmed display in Firefox but reported overlapping far eye. Six patch m
 
 ## Eye rig proof of concept
 v0.4.2 neutral-only independent eyes implemented, default original unchanged. 28/28 unit/regression checks and 13 native draws PASS. Art/device review pending; v0.4.1 device correction not explicitly confirmed. [Report](../experiments/IVL-001/IVL-001B-EXP-EYES-01-report.md).
+
+## Stable eye checkpoint
+v0.4.2 device render observed; far eye distortion reported in fear/anger with independent rig off. v0.4.3 preserves original far eye, provisional asymmetry tradeoff; 6 mask + 3 blend checks, 28 unit/regression checks and 13 native draws PASS. Owner retest pending. [Report](../experiments/IVL-001/IVL-001B-EXP-EYES-02-report.md).
