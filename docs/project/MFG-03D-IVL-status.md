@@ -76,3 +76,6 @@ v0.5.1 device diagnostic near 60 FPS, 2/2 treasures; owner reports residual view
 
 ## Environment concept checkpoint
 IVL-001C-01 concept keyframe created; owner review pending. No environment code, art acceptance or performance claim. [Reference](../design/IVL-001C-01-turquoise-sanctuary-concept-v0.1.md).
+
+## Environment architecture checkpoint
+Owner accepted KF01 aesthetic direction for this stage. IVL-001C-02 accepted; IVL-001C-03 draft architecture specifies layers, rendering, budgets and verification. C-04 not started. v0.5.2 unchanged. [Architecture](../design/IVL-001C-03-environment-architecture-v0.1.md).

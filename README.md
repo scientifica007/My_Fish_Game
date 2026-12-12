@@ -88,3 +88,6 @@ Forward gaze accepted for the current stage. Firefox device diagnostic: 2/2 trea
 
 ## Turquoise Sanctuary — first environment concept
 [IVL-001C-01 concept reference](docs/design/IVL-001C-01-turquoise-sanctuary-concept-v0.1.md). Static concept keyframe created following owner authorization; review pending. v0.5.2 remains unchanged.
+
+## Turquoise Sanctuary architecture
+Owner accepted KF01 art direction. [Environment architecture v0.1](docs/design/IVL-001C-03-environment-architecture-v0.1.md). IVL-001C-02 accepted; C-03 design draft awaiting review; no environment runtime changes.

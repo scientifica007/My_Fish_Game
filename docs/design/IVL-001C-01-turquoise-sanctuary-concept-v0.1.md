@@ -18,3 +18,6 @@ Owner approves art direction and required adjustments first. Then define layer g
 
 ## Next step
 IVL-001C-02: critique and refine reference; freeze approved artistic direction before layer engineering. No new runtime implementation in this commit.
+
+## Owner acceptance — 2026-12-12
+"أوافق، المستوى الجمالي مقبول". KF01 visual direction accepted for current stage. This closes IVL-001C-02; not a runtime acceptance or final art score. See [environment architecture draft](IVL-001C-03-environment-architecture-v0.1.md). Original concept file and historical record retained.

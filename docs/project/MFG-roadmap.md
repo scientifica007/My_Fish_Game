@@ -45,3 +45,6 @@ IVL-001B-2D-01: Canvas 2D character candidate alongside 3D; device review and co
 
 ## تحديث مسار البيئة البحرية
 IVL-001B-INT-03 v0.5.2: accepted for current stage. IVL-001C-01: concept keyframe created, review pending. IVL-001C-02: critique/refine/approve before layer engineering. Environment runtime not started. [Reference](../design/IVL-001C-01-turquoise-sanctuary-concept-v0.1.md).
+
+## تحديث هندسة البيئة البحرية
+IVL-001C-02: owner accepted visual direction. C-03 architecture draft documented; C-04 water/light lab pending architecture approval. [Architecture](../design/IVL-001C-03-environment-architecture-v0.1.md). No runtime change.
