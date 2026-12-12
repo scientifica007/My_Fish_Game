@@ -94,3 +94,6 @@ Owner accepted KF01 art direction. [Environment architecture v0.1](docs/design/I
 
 ## Water and lighting v0.6.0
 [Lab](lab/ivl-001c-water/README.md) · [Report](docs/experiments/IVL-001/IVL-001C-04-report.md). Architecture accepted; isolated procedural shader study implemented, 5 new tests and 36 regression tests PASS, 12 native draws PASS. Browser review pending.
+
+## Marine art assets v0.6.1
+[Batch 1 report](docs/experiments/IVL-001/IVL-001C-05A-report.md) · [Asset metadata](lab/ivl-001c-marine-art/manifest.json). Owner liked water lab; six transparent assets and a 6 MiB decoded atlas prepared, visual review pending.

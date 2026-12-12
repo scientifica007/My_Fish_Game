@@ -1,0 +1,151 @@
+{
+  "version": "0.6.1",
+  "atlas": "atlas.png",
+  "atlasSize": [
+    1536,
+    1024
+  ],
+  "alpha": "straight",
+  "mipmaps": false,
+  "textureFilter": "linear",
+  "assets": [
+    {
+      "id": "rock-stack",
+      "title": "Rock formation",
+      "kind": "rock",
+      "file": "assets/rock-stack.png",
+      "rect": [
+        22,
+        55,
+        467,
+        402
+      ],
+      "size": [
+        467,
+        402
+      ],
+      "anchor": [
+        0.5,
+        1
+      ],
+      "suggestedWorldWidth": 5.5,
+      "collision": "undefined",
+      "sha256": "2d64272c12af5be186aa8656df44c845fc2a34926427fb7fb4ad03ef59b9c39f"
+    },
+    {
+      "id": "rock-arch",
+      "title": "Stone arch",
+      "kind": "rock",
+      "file": "assets/rock-arch.png",
+      "rect": [
+        520,
+        39,
+        496,
+        433
+      ],
+      "size": [
+        496,
+        433
+      ],
+      "anchor": [
+        0.5,
+        1
+      ],
+      "suggestedWorldWidth": 7.5,
+      "collision": "undefined",
+      "sha256": "e69ffa30066a95c59b19b96ba21ebfecc931d2682c3ca4356d3f0d09d8a313fa"
+    },
+    {
+      "id": "branch-coral",
+      "title": "Branching coral",
+      "kind": "coral",
+      "file": "assets/branch-coral.png",
+      "rect": [
+        1049,
+        41,
+        461,
+        430
+      ],
+      "size": [
+        461,
+        430
+      ],
+      "anchor": [
+        0.5,
+        1
+      ],
+      "suggestedWorldWidth": 3.2,
+      "collision": "undefined",
+      "sha256": "e84e21a88377c0f15a05c8d08ed66ddbb4e5c6ac715f37807c4358152d9687ab"
+    },
+    {
+      "id": "brain-coral",
+      "title": "Brain coral",
+      "kind": "coral",
+      "file": "assets/brain-coral.png",
+      "rect": [
+        21,
+        596,
+        469,
+        344
+      ],
+      "size": [
+        469,
+        344
+      ],
+      "anchor": [
+        0.5,
+        1
+      ],
+      "suggestedWorldWidth": 3,
+      "collision": "undefined",
+      "sha256": "d2b9724f5320705b75148aefefeddec098951f34907a2aaec7ef451395ad8f16"
+    },
+    {
+      "id": "sea-grass",
+      "title": "Sea grass",
+      "kind": "plant",
+      "file": "assets/sea-grass.png",
+      "rect": [
+        552,
+        539,
+        431,
+        458
+      ],
+      "size": [
+        431,
+        458
+      ],
+      "anchor": [
+        0.5,
+        1
+      ],
+      "suggestedWorldWidth": 2.7,
+      "collision": "undefined",
+      "sha256": "6dfd3819fcf1d2f7157392994c2d48b63fc2aa32d6f97042ba3357066bc05cc9"
+    },
+    {
+      "id": "anemone",
+      "title": "Sea anemone",
+      "kind": "plant",
+      "file": "assets/anemone.png",
+      "rect": [
+        1041,
+        546,
+        477,
+        443
+      ],
+      "size": [
+        477,
+        443
+      ],
+      "anchor": [
+        0.5,
+        1
+      ],
+      "suggestedWorldWidth": 2.8,
+      "collision": "undefined",
+      "sha256": "9d4c46b6be6743e40a6dce92241646dab11a55f3aeed3fa529bd5c84d90083e6"
+    }
+  ]
+}

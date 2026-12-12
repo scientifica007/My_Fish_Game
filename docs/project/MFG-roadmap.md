@@ -51,3 +51,6 @@ IVL-001C-02: owner accepted visual direction. C-03 architecture draft documented
 
 ## تحديث مختبر المياه
 IVL-001C-03 accepted for experimentation; C-04 v0.6.0 isolated lab implemented and native draw verified. Owner review pending before C-05. No playable environment integration.
+
+## تحديث الأصول الفنية البحرية
+C-04 owner accepted qualitative result. C-05A first six assets prepared, review pending. C-05 remains in progress; C-06 animation and C-07 integration not started. [Report](../experiments/IVL-001/IVL-001C-05A-report.md).

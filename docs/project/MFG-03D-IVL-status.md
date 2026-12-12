@@ -82,3 +82,6 @@ Owner accepted KF01 aesthetic direction for this stage. IVL-001C-02 accepted; IV
 
 ## Water laboratory checkpoint
 Owner approved environment architecture. C-04 v0.6.0 procedural water/light lab implemented; 5 unit + 36 baseline regression checks and 12 native draws passed. Browser navigation blocked before load; device/art/performance review pending. v0.5.2 unchanged. [Report](../experiments/IVL-001/IVL-001C-04-report.md).
+
+## Marine asset checkpoint
+C-04 qualitative owner acceptance and device trial reported; no measured diagnostic supplied. C-05A six separate art assets and atlas prepared; static review pending, no runtime environment integration. [Report](../experiments/IVL-001/IVL-001C-05A-report.md).
