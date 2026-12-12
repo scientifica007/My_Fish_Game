@@ -60,3 +60,6 @@ C-05A favorable owner feedback; C-05B six further assets prepared, review pendin
 
 ## Treasure and artifact split
 C-05C1 treasure sprites prepared (v0.6.3); C-05C2 shells and relics pending. C-05B favorable feedback recorded. [Report](../experiments/IVL-001/IVL-001C-05C1-report.md).
+
+## Shell and relic completion
+C-05C2 v0.6.4 assets prepared; review pending. C-05D marine fauna next; then animation and integration. [Report](../experiments/IVL-001/IVL-001C-05C2-report.md).

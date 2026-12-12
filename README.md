@@ -103,3 +103,6 @@ Owner accepted KF01 art direction. [Environment architecture v0.1](docs/design/I
 
 ## Treasure art v0.6.3
 [Report](docs/experiments/IVL-001/IVL-001C-05C1-report.md) · [Manifest](lab/ivl-001c-treasures/manifest.json). C-05B favorable feedback; six treasures, 18 cumulative assets; C-05C2 relics pending.
+
+## Shells and relics v0.6.4
+[Report](docs/experiments/IVL-001/IVL-001C-05C2-report.md) · [Manifest](lab/ivl-001c-relics/manifest.json). Six additional sprites, 24 cumulative; art review pending.

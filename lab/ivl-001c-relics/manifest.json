@@ -1,0 +1,158 @@
+{
+  "version": "0.6.4",
+  "atlas": "atlas.png",
+  "atlasSize": [
+    1440,
+    960
+  ],
+  "cellSize": 480,
+  "alpha": "straight",
+  "mipmaps": false,
+  "textureFilter": "linear",
+  "assets": [
+    {
+      "id": "shell-closed",
+      "title": "Closed scallop",
+      "kind": "shell",
+      "role": "discovery",
+      "file": "assets/shell-closed.png",
+      "rect": [
+        38,
+        65,
+        403,
+        349
+      ],
+      "size": [
+        403,
+        349
+      ],
+      "anchor": [
+        0.5,
+        1
+      ],
+      "suggestedWorldWidth": 1.8,
+      "collision": "undefined",
+      "sha256": "fb98392f63821d2170973e78bafcdaecb2ac17f21b4102944dd9d62371aa0894"
+    },
+    {
+      "id": "shell-open",
+      "title": "Open empty scallop",
+      "kind": "shell",
+      "role": "discovery",
+      "file": "assets/shell-open.png",
+      "rect": [
+        515,
+        44,
+        409,
+        391
+      ],
+      "size": [
+        409,
+        391
+      ],
+      "anchor": [
+        0.5,
+        1
+      ],
+      "suggestedWorldWidth": 1.8,
+      "collision": "undefined",
+      "sha256": "dbc126d094c6340a075ac05267d6fb94a1d577fd0ec37796ba19ac2d6622c8f8"
+    },
+    {
+      "id": "ancient-key",
+      "title": "Ancient golden key",
+      "kind": "relic",
+      "role": "collectible",
+      "file": "assets/ancient-key.png",
+      "rect": [
+        988,
+        22,
+        424,
+        436
+      ],
+      "size": [
+        424,
+        436
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "suggestedWorldWidth": 0.9,
+      "collision": "undefined",
+      "sha256": "5c3a2ec7df82161f707f28490058ebe17351054e1cf74170888e9fde9c45817e"
+    },
+    {
+      "id": "ancient-amphora",
+      "title": "Ancient amphora",
+      "kind": "relic",
+      "role": "scenery",
+      "file": "assets/ancient-amphora.png",
+      "rect": [
+        58,
+        494,
+        363,
+        451
+      ],
+      "size": [
+        363,
+        451
+      ],
+      "anchor": [
+        0.5,
+        1
+      ],
+      "suggestedWorldWidth": 2,
+      "collision": "undefined",
+      "sha256": "6228ff0f1bf0d91fc02509de55e39363979769104e33a07904335958cc0e8208"
+    },
+    {
+      "id": "violet-crystals",
+      "title": "Violet crystals",
+      "kind": "crystal",
+      "role": "scenery",
+      "file": "assets/violet-crystals.png",
+      "rect": [
+        521,
+        508,
+        397,
+        423
+      ],
+      "size": [
+        397,
+        423
+      ],
+      "anchor": [
+        0.5,
+        1
+      ],
+      "suggestedWorldWidth": 2.5,
+      "collision": "undefined",
+      "sha256": "74ac5ec41def78b7f93dee521eda0c1731047743b4dd64bf158860e243aa37de"
+    },
+    {
+      "id": "spiral-fragment",
+      "title": "Spiral stone fragment",
+      "kind": "relic",
+      "role": "collectible",
+      "file": "assets/spiral-fragment.png",
+      "rect": [
+        999,
+        523,
+        401,
+        393
+      ],
+      "size": [
+        401,
+        393
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "suggestedWorldWidth": 1.4,
+      "collision": "undefined",
+      "sha256": "48ad0e07a9a5e9e2ec69ba84639a7ef165af87ed8a912b1dfa8f0541d48b8b00"
+    }
+  ]
+}

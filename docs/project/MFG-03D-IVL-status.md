@@ -91,3 +91,6 @@ C-05A favorable owner feedback; C-05B v0.6.2 six assets prepared and static comp
 
 ## Treasure art checkpoint
 C-05B favorable owner feedback. C-05C1 six treasure sprites and compact atlas verified, static review pending. Two unsuitable artifact posters rejected. C-05C2 pending; no runtime integration. [Report](../experiments/IVL-001/IVL-001C-05C1-report.md).
+
+## Shell and relic checkpoint
+C-05C1 favorable feedback; C-05C2 six sprites and atlas prepared, static preview inspected. Two unsuitable poster attempts rejected. No animation or runtime integration. [Report](../experiments/IVL-001/IVL-001C-05C2-report.md).
