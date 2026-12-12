@@ -1,0 +1,164 @@
+{
+  "version": "0.6.5",
+  "atlas": "atlas.png",
+  "atlasSize": [
+    1584,
+    1056
+  ],
+  "cellSize": 528,
+  "alpha": "straight",
+  "mipmaps": false,
+  "textureFilter": "linear",
+  "assets": [
+    {
+      "id": "blue-tang",
+      "title": "Blue tang",
+      "kind": "fish",
+      "file": "assets/blue-tang.png",
+      "rect": [
+        57,
+        130,
+        414,
+        268
+      ],
+      "size": [
+        414,
+        268
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "suggestedWorldWidth": 2.2,
+      "orientation": "right",
+      "motionProposal": "tail-wave",
+      "collision": "undefined",
+      "sha256": "9461fe0fe5ef6a4e779eaa1e5ffe5a3acc518a07ae7b39ebcadb998f30baf747"
+    },
+    {
+      "id": "butterflyfish",
+      "title": "Butterflyfish",
+      "kind": "fish",
+      "file": "assets/butterflyfish.png",
+      "rect": [
+        594,
+        107,
+        395,
+        313
+      ],
+      "size": [
+        395,
+        313
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "suggestedWorldWidth": 1.8,
+      "orientation": "right",
+      "motionProposal": "tail-wave",
+      "collision": "undefined",
+      "sha256": "bc8cc0804b25650ab0d02652183c890d6b36c8d3325c3f8d9d26f181428e1c69"
+    },
+    {
+      "id": "silver-fish",
+      "title": "Silver schooling fish",
+      "kind": "fish",
+      "file": "assets/silver-fish.png",
+      "rect": [
+        1106,
+        162,
+        427,
+        204
+      ],
+      "size": [
+        427,
+        204
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "suggestedWorldWidth": 1,
+      "orientation": "right",
+      "motionProposal": "school-tail-wave",
+      "collision": "undefined",
+      "sha256": "df6d76a1cea27716a9e5bb1ea6ea471c31e98e74469856365484d18a8a001874"
+    },
+    {
+      "id": "sea-turtle",
+      "title": "Sea turtle",
+      "kind": "turtle",
+      "file": "assets/sea-turtle.png",
+      "rect": [
+        29,
+        638,
+        469,
+        307
+      ],
+      "size": [
+        469,
+        307
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "suggestedWorldWidth": 4.5,
+      "orientation": "right",
+      "motionProposal": "flipper-stroke",
+      "collision": "undefined",
+      "sha256": "1c351573f9f543f6d5fb020b08d0b0f619eb381561895e2a28bd20368cd4bff3"
+    },
+    {
+      "id": "jellyfish",
+      "title": "Jellyfish",
+      "kind": "jellyfish",
+      "file": "assets/jellyfish.png",
+      "rect": [
+        613,
+        561,
+        358,
+        462
+      ],
+      "size": [
+        358,
+        462
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "suggestedWorldWidth": 2.2,
+      "orientation": "upright",
+      "motionProposal": "bell-pulse",
+      "collision": "undefined",
+      "sha256": "c484d279bcbbe4db9d84d9d9abaf539bd7c017fd2236c857121010f148d8ee1b"
+    },
+    {
+      "id": "seahorse",
+      "title": "Seahorse",
+      "kind": "seahorse",
+      "file": "assets/seahorse.png",
+      "rect": [
+        1180,
+        568,
+        280,
+        447
+      ],
+      "size": [
+        280,
+        447
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "suggestedWorldWidth": 1.1,
+      "orientation": "upright",
+      "motionProposal": "upright-drift",
+      "collision": "undefined",
+      "sha256": "6f2c47fca6af16ff20028b018e4015d266a48c38d279d595961de2c7ea87594a"
+    }
+  ]
+}

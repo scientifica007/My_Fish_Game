@@ -63,3 +63,6 @@ C-05C1 treasure sprites prepared (v0.6.3); C-05C2 shells and relics pending. C-0
 
 ## Shell and relic completion
 C-05C2 v0.6.4 assets prepared; review pending. C-05D marine fauna next; then animation and integration. [Report](../experiments/IVL-001/IVL-001C-05C2-report.md).
+
+## Initial marine fauna batch
+C-05D v0.6.5 art prepared; owner review pending. Initial library has 30 sprites; proposed freeze before C-06A vegetation/collectible motion and C-06B creature motion. Predators deferred to hazard design. [Report](../experiments/IVL-001/IVL-001C-05D-report.md).

@@ -94,3 +94,6 @@ C-05B favorable owner feedback. C-05C1 six treasure sprites and compact atlas ve
 
 ## Shell and relic checkpoint
 C-05C1 favorable feedback; C-05C2 six sprites and atlas prepared, static preview inspected. Two unsuitable poster attempts rejected. No animation or runtime integration. [Report](../experiments/IVL-001/IVL-001C-05C2-report.md).
+
+## Marine fauna checkpoint
+C-05C2 favorable owner feedback; C-05D six sprites and atlas verified, static preview inspected. 30 cumulative art assets, no new runtime integration. Proposed initial library freeze and C-06 motion labs. [Report](../experiments/IVL-001/IVL-001C-05D-report.md).

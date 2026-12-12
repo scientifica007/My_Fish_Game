@@ -106,3 +106,6 @@ Owner accepted KF01 art direction. [Environment architecture v0.1](docs/design/I
 
 ## Shells and relics v0.6.4
 [Report](docs/experiments/IVL-001/IVL-001C-05C2-report.md) · [Manifest](lab/ivl-001c-relics/manifest.json). Six additional sprites, 24 cumulative; art review pending.
+
+## Marine fauna v0.6.5
+[Report](docs/experiments/IVL-001/IVL-001C-05D-report.md) · [Manifest](lab/ivl-001c-fauna/manifest.json). Six additional fauna sprites; 30 cumulative. Initial library review pending; motion labs next.
