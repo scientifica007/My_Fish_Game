@@ -42,3 +42,6 @@
 
 ## Parallel character study
 IVL-001B-2D-01: Canvas 2D character candidate alongside 3D; device review and comparison pending before integration. Concept v0.2 unchanged.
+
+## تحديث مسار البيئة البحرية
+IVL-001B-INT-03 v0.5.2: accepted for current stage. IVL-001C-01: concept keyframe created, review pending. IVL-001C-02: critique/refine/approve before layer engineering. Environment runtime not started. [Reference](../design/IVL-001C-01-turquoise-sanctuary-concept-v0.1.md).

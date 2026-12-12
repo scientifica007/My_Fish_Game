@@ -73,3 +73,6 @@ v0.5.1 device diagnostic near 60 FPS, 2/2 treasures; owner reports residual view
 
 ## Integration reference acceptance
 2026-12-12: owner reports improved gaze and accepts v0.5.2. Device runtime observed in Firefox; 2/2 treasures, 2044 frame intervals, mean 59.41 FPS, P95 18 ms, P99 22 ms, one 91 ms frame, 0.0167 s dropped simulation. Diagnostic only, not controlled benchmark. Forward-gaze refinement closed for this stage; remaining facial rig and environment work open. Next proposed IVL-001C visual direction; no implementation authorization inferred.
+
+## Environment concept checkpoint
+IVL-001C-01 concept keyframe created; owner review pending. No environment code, art acceptance or performance claim. [Reference](../design/IVL-001C-01-turquoise-sanctuary-concept-v0.1.md).

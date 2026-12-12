@@ -85,3 +85,6 @@ EXP-01 v0.4.1: far-eye compositing defect corrected; [report](docs/experiments/I
 
 ### Owner acceptance of v0.5.2
 Forward gaze accepted for the current stage. Firefox device diagnostic: 2/2 treasures, mean 59.41 FPS, P95 18 ms; one 91 ms frame. Preserve v0.5.2 as integration reference; next proposed stage IVL-001C environment design, not started.
+
+## Turquoise Sanctuary — first environment concept
+[IVL-001C-01 concept reference](docs/design/IVL-001C-01-turquoise-sanctuary-concept-v0.1.md). Static concept keyframe created following owner authorization; review pending. v0.5.2 remains unchanged.
