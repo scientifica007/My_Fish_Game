@@ -79,3 +79,6 @@ EXP-01 v0.4.1: far-eye compositing defect corrected; [report](docs/experiments/I
 
 ## Attentive swimming v0.5.1
 [Report](docs/experiments/IVL-001/IVL-001B-INT-02-report.md). v0.5.0 owner runtime observed; forward-looking ordinary smile and original player-facing celebration added. Device retest pending.
+
+## Clearer forward gaze v0.5.2
+[Report](docs/experiments/IVL-001/IVL-001B-INT-03-report.md) · [Lab](lab/ivl-001b-integration-r03/README.md). v0.5.1 gaze not fully accepted; normal eye interiors reconstructed, previous assets preserved. Device review pending.

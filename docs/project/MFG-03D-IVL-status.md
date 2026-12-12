@@ -67,3 +67,6 @@ v0.4.4 far-eye correction provisionally accepted by owner. IVL-001B-INT-01 v0.5.
 
 ## Attentive swimming checkpoint
 Owner praised integration; diagnostic data show ~60 FPS mean and two collectibles collected. v0.5.1 normal forward gaze and achievement eye contact candidate, 36/36 tests and native draw checks passed, device/art review pending. [Report](../experiments/IVL-001/IVL-001B-INT-02-report.md).
+
+## Forward gaze refinement
+v0.5.1 device diagnostic near 60 FPS, 2/2 treasures; owner reports residual viewer-directed gaze. v0.5.2 targeted eye art rework, 36 unit and 16 native draw cases PASS, visual/device retest pending. [Report](../experiments/IVL-001/IVL-001B-INT-03-report.md).
