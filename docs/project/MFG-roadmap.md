@@ -57,3 +57,6 @@ C-04 owner accepted qualitative result. C-05A first six assets prepared, review 
 
 ## Marine asset diversification
 C-05A favorable owner feedback; C-05B six further assets prepared, review pending. C-05C collectibles and artifacts proposed next. Animation and integration remain open.
+
+## Treasure and artifact split
+C-05C1 treasure sprites prepared (v0.6.3); C-05C2 shells and relics pending. C-05B favorable feedback recorded. [Report](../experiments/IVL-001/IVL-001C-05C1-report.md).

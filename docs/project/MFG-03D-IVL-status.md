@@ -88,3 +88,6 @@ C-04 qualitative owner acceptance and device trial reported; no measured diagnos
 
 ## Marine assets batch II
 C-05A favorable owner feedback; C-05B v0.6.2 six assets prepared and static composition inspected. Six asset checks and opening check PASS; no browser or integration test. [Report](../experiments/IVL-001/IVL-001C-05B-report.md).
+
+## Treasure art checkpoint
+C-05B favorable owner feedback. C-05C1 six treasure sprites and compact atlas verified, static review pending. Two unsuitable artifact posters rejected. C-05C2 pending; no runtime integration. [Report](../experiments/IVL-001/IVL-001C-05C1-report.md).

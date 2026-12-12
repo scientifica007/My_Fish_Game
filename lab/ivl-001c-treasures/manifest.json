@@ -1,0 +1,164 @@
+{
+  "version": "0.6.3",
+  "atlas": "atlas.png",
+  "atlasSize": [
+    1344,
+    896
+  ],
+  "cellSize": 448,
+  "alpha": "straight",
+  "mipmaps": false,
+  "textureFilter": "linear",
+  "assets": [
+    {
+      "id": "white-pearl",
+      "title": "White pearl",
+      "kind": "treasure",
+      "rarity": "common",
+      "role": "collectible",
+      "file": "assets/white-pearl.png",
+      "rect": [
+        63,
+        62,
+        321,
+        323
+      ],
+      "size": [
+        321,
+        323
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "suggestedWorldWidth": 0.65,
+      "collision": "undefined",
+      "sha256": "f422b8fc03476b7a668e52e5357de0a04ac0d8a4258ffb6e6a8a4b248757052c"
+    },
+    {
+      "id": "gold-pearl",
+      "title": "Golden pearl",
+      "kind": "treasure",
+      "rarity": "rare",
+      "role": "collectible",
+      "file": "assets/gold-pearl.png",
+      "rect": [
+        510,
+        61,
+        323,
+        326
+      ],
+      "size": [
+        323,
+        326
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "suggestedWorldWidth": 0.72,
+      "collision": "undefined",
+      "sha256": "7b1df53e60939d48d70ff3806c246d7855ea14bc16cf95ed3c8e935a22106f54"
+    },
+    {
+      "id": "black-pearl",
+      "title": "Black pearl",
+      "kind": "treasure",
+      "rarity": "exceptional",
+      "role": "collectible",
+      "file": "assets/black-pearl.png",
+      "rect": [
+        959,
+        60,
+        321,
+        327
+      ],
+      "size": [
+        321,
+        327
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "suggestedWorldWidth": 0.75,
+      "collision": "undefined",
+      "sha256": "c2401af20e687bf7d096007a6fc363136961ef2bb67a7bf31162ae33d9ecee0f"
+    },
+    {
+      "id": "gold-coin",
+      "title": "Ancient gold coin",
+      "kind": "treasure",
+      "rarity": "common",
+      "role": "collectible",
+      "file": "assets/gold-coin.png",
+      "rect": [
+        35,
+        478,
+        377,
+        387
+      ],
+      "size": [
+        377,
+        387
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "suggestedWorldWidth": 0.65,
+      "collision": "undefined",
+      "sha256": "aa19152249772c9522f3f3b1372bb50b28d32c9f0c31cea83646447acaa3b62f"
+    },
+    {
+      "id": "cyan-gem",
+      "title": "Cyan gemstone",
+      "kind": "treasure",
+      "rarity": "rare",
+      "role": "collectible",
+      "file": "assets/cyan-gem.png",
+      "rect": [
+        491,
+        496,
+        361,
+        351
+      ],
+      "size": [
+        361,
+        351
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "suggestedWorldWidth": 0.85,
+      "collision": "undefined",
+      "sha256": "c524bb2d6fa330be044f31dcf8372129996369ac24c5b2fe38dfe9cf826e17e7"
+    },
+    {
+      "id": "treasure-chest",
+      "title": "Open treasure chest",
+      "kind": "treasure",
+      "rarity": "exceptional",
+      "role": "discovery",
+      "file": "assets/treasure-chest.png",
+      "rect": [
+        908,
+        460,
+        424,
+        423
+      ],
+      "size": [
+        424,
+        423
+      ],
+      "anchor": [
+        0.5,
+        1
+      ],
+      "suggestedWorldWidth": 2.7,
+      "collision": "undefined",
+      "sha256": "fd60281c14fa335d0313c1dbee0062b67c57c526b94d44687b1781cbe8e0ce41"
+    }
+  ]
+}

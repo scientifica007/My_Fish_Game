@@ -100,3 +100,6 @@ Owner accepted KF01 art direction. [Environment architecture v0.1](docs/design/I
 
 ## Marine assets batch II v0.6.2
 [Report](docs/experiments/IVL-001/IVL-001C-05B-report.md) · [Manifest](lab/ivl-001c-marine-art-r02/manifest.json). Favorable feedback on batch I; six additional assets, 12 total, new atlas verified. Review pending.
+
+## Treasure art v0.6.3
+[Report](docs/experiments/IVL-001/IVL-001C-05C1-report.md) · [Manifest](lab/ivl-001c-treasures/manifest.json). C-05B favorable feedback; six treasures, 18 cumulative assets; C-05C2 relics pending.
